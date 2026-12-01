@@ -6,6 +6,8 @@ to the final checks.
 
 [Open the live Garage Projects site](https://garage-projects.onrender.com/)
 
+Reviewers can [request access to the demo sign-in details](https://docs.google.com/document/d/1E3v26giTwME5H6JF3FQqPS6CBX7fMxTzJsc7aMjKo6Q/edit?usp=sharing).
+
 ## Getting started
 
 Install Git and Python 3.12, then clone the project:
